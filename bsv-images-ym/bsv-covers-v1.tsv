@@ -455,6 +455,7 @@ bsv-apple-united-states-85-usd.jpg	fea9583729c181489717	f49860ea0b8c1473afd33ebb
 bsv-apple-united-states-9-usd.jpg	7d159062fb7421a30281	fca1ec0f6fe329bca55ee8a4a53220dce6231909	253563
 bsv-apple-united-states-90-usd.jpg	4a79189617d28a8f0c82	6e5a49fa5d42764cbebe6ffb9578064d9cb02444	256353
 bsv-apple-united-states-95-usd.jpg	4b95d2a721c9a956acfe	b91bfd7526eea675c1b6a5fefa211b956220b834	256158
+bsv-apple-vietnam-2000000-vnd.jpg	382bec91fc66160a7e06	32e701d9c0f5d00a8e0f2860e2ed8bd30a77b260	260224
 bsv-battle.net-brazil-100-brl.jpg	9257543b25861f2fa043	c7188a2f8c9688e0a3d4dda0faaff03834ced897	274255
 bsv-battle.net-brazil-30-brl.jpg	cba0deb57d0605371e26	49640b41adcdf1af84db662a0933cad7de4e0425	273359
 bsv-battle.net-brazil-50-brl.jpg	b57d4f88b360b1531995	c78c430dfeae70d52679b4d35ac9b8e72798fb1e	273205
@@ -3477,7 +3478,6 @@ bsv-steam-germany-35-eur.jpg	a5b552bbc7e25dd9b757	e66252fbcf1de77669c6bac2c6b279
 bsv-steam-germany-4-eur.jpg	4b3822104013aaeff846	194c0352266612b499cc98dd8afedff6625cb8f4	252475
 bsv-steam-germany-5-eur.jpg	8a978efb2e08fccf6936	033d83bfe158ce3f7df0fb6e6be639a61d1f97c4	253202
 bsv-steam-global-1-usd.jpg	560685eb5587e85470de	5d2900b6ba9a8c6db8fa57ea3006119da0682cad	254979
-bsv-steam-global-10-usd.jpg	a1fb7c61ef6de9337031	cebd6275cf662ecf40d9f95c1426d74738cd69c8	257677
 bsv-steam-global-2-usd.jpg	d82cabfcb21247d0f9b9	83ad65dc42bb287fa974bb186b73445f4148b9f1	256551
 bsv-steam-global-20-usd.jpg	f3d1d2870cfa8ab2d20f	782a3e529433239352e3b0c7a1d9f0ea36fe2fcc	259532
 bsv-steam-global-3-usd.jpg	600c516ad2ebc8418231	37d48ba37f2430f2dcf27402622923f596ac2e31	256835
@@ -5966,6 +5966,7 @@ bsv-yandex-apple-united-states-85-usd.jpg	ba19fb5451a71f9ca994	f653aa34b90338cb0
 bsv-yandex-apple-united-states-9-usd.jpg	bb22c8236bc51b32495a	43e552a47036936a71b3f566be4d50f60687c42c	254573
 bsv-yandex-apple-united-states-90-usd.jpg	a3221bfd70eba5898a0b	15ac61cbf02850832936ab1a39c91687aac493af	257193
 bsv-yandex-apple-united-states-95-usd.jpg	80e221e49d23db9ce869	602b72a1800d8e1741c8af246c7d39d837ad1546	257177
+bsv-yandex-apple-vietnam-2000000-vnd.jpg	bac23aa0bf231e0106a2	e654549e1383a37978b175872e298a88adfe7613	260963
 bsv-yandex-battle.net-brazil-100-brl.jpg	ffd315b1c24e277c80bb	e39bda0a33b7c4c5414b43441ad5244019b0ce68	273421
 bsv-yandex-battle.net-brazil-30-brl.jpg	919ffa43779bb5ac0998	3f7038eb103d319421093e3d10d018ea94be5e6f	272371
 bsv-yandex-battle.net-brazil-50-brl.jpg	c73a22945bac9437b4cd	01d8a375b40f1f2c0f39bc2742b126ef79368dc3	272340
@@ -8975,7 +8976,6 @@ bsv-yandex-steam-germany-35-eur.jpg	81d42bbd5fd2e0224693	0f3bfc4990a1c7b3bf53430
 bsv-yandex-steam-germany-4-eur.jpg	d704354f60a86f7c8f9a	07699924bdec31a1b31c33b611eb112f4c1fe996	253790
 bsv-yandex-steam-germany-5-eur.jpg	ad4ae7b3994b7abc0d2b	e61ef53cf42c0086ec753a385fdcbd2b5e95bda8	254390
 bsv-yandex-steam-global-1-usd.jpg	2612bc7b657d37f1a19e	5f304ce82e6dc3941b7147e3f7eecd8b83712593	256175
-bsv-yandex-steam-global-10-usd.jpg	7586bfdaf5aeef9883d6	fd087a9ef2af9a9ce0a01beb0ce204d211482011	258700
 bsv-yandex-steam-global-2-usd.jpg	f8798726885e3773f70c	4ef6b38dda08ee93dd81c5a8f519547017141f94	257649
 bsv-yandex-steam-global-20-usd.jpg	d364a87f19d4d1d86534	52b58d430ab84d88a1ade3fcba6f4de329c4a681	260555
 bsv-yandex-steam-global-3-usd.jpg	50beb0b25ffee08f88a3	077a8a6c6cb6b9ed9b2a0a7bd8f27ebe1f5f2cfc	257898
