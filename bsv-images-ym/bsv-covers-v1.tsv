@@ -75,7 +75,6 @@ bsv-apple-china-500-cny.jpg	6329a02786497e3e10be	cf3288c1df997cb28eb588113251746
 bsv-apple-china-68-cny.jpg	b34cfccdffef5a5145a7	b80bc135b8f1a93bda41dab0e5b09b2c0ca6033e	266933
 bsv-apple-egypt-1000-egp.jpg	7c4e7a38f80d5216603d	b75feb669d703f0d4bf33c6a7495bf47daa7b199	267157
 bsv-apple-egypt-1160-egp.jpg	693ae355f81dffe064d5	d72dfab5d1af44dc0d77590e85350602d642ee4c	266725
-bsv-apple-egypt-1500-egp.jpg	fa8ba1d6e985b613a877	c94a4afad3440ee748cdf1ed34daac397e40afdc	267347
 bsv-apple-egypt-500-egp.jpg	6f15e4cb579f90034f50	1320e17c34d949aed4721bb382705be790945827	267131
 bsv-apple-egypt-570-egp.jpg	5246c2de40a19b94542c	34909ee1579793396c7c513e438efb470d61d6e5	266109
 bsv-apple-finland-10-eur.jpg	cd948dc7a2f865ba1990	8f8c49b8668a3912393ae4ba38c4773a0251686c	265212
@@ -411,7 +410,6 @@ bsv-apple-united-kingdom-200-gbp.jpg	1077c4d2bdf82e0c5a23	4e732eea0bd6ceea5dac4b
 bsv-apple-united-kingdom-25-gbp.jpg	b51c7cf13886f88646a3	9fe24cc30b146ca2a1159befc13a39251e4bd470	272535
 bsv-apple-united-kingdom-250-gbp.jpg	0934907e2041bbc7da8d	013bc801d9c4bac928f3cbd35069846a346e38e5	275300
 bsv-apple-united-kingdom-300-gbp.jpg	dddfa8e60dab54ea41ae	10af83ac9ba55da50417e5f6f3ab71d3c4184252	275651
-bsv-apple-united-kingdom-33-gbp.jpg	bdf8d461a5d770e8a422	1d572b6f60fdfd4d35bd011b2de4bbed5131f86d	272965
 bsv-apple-united-kingdom-350-gbp.jpg	a78fea8c946b3eae1f5e	5652fc1869ef44c382953fd0c91c6165f3f41d32	275419
 bsv-apple-united-kingdom-40-gbp.jpg	98bebed67b6cd114a489	73b9e50794bf154445c1cc70e83e29d428909314	272046
 bsv-apple-united-kingdom-400-gbp.jpg	86348c0bafb0f19b3f22	d60a6f5ea8ee70e81a9c4d91fdc6b7a2eba306e8	274747
@@ -588,7 +586,7 @@ bsv-ea-germany-15-eur.jpg	ba6e0c7442a82020e46d	0d9e36a7a88e4ff692dba801c8af58876
 bsv-ea-germany-25-eur.jpg	e1cb7999239b7bc5e993	c00c2e4f060abf7cecd3530f0424a75fd0016abc	256534
 bsv-ea-germany-40-eur.jpg	303d1a10c426903b968f	4521156c1cb44a315bd18556573afadbb75a4cd7	255853
 bsv-ea-germany-70-eur.jpg	b38f0ac3ee92cb489dd3	dcf7b5e5fbda187d4eba23b4c2a59aeb3caba80e	255552
-bsv-ea-global-25-eur.jpg	9c11957a02bc0117ba79	a1314c62888f553940c4df9b238b1bc8b339fbb0	259417
+bsv-ea-global-1-months.jpg	6e2bc66c69eb07e435c8	f92a8bd75a4d4a6a96864ba97f00e09861e7f0f8	259382
 bsv-ea-ireland-100-eur.jpg	150dea6880c8a15d1f0e	2c58d2f6a8d124e08784906497fca2ab9e0341f0	257054
 bsv-ea-ireland-15-eur.jpg	01d832b93c9f211ffed2	0d8d608ceca1a83f4eb5188b692bab0f2ba25116	254560
 bsv-ea-ireland-25-eur.jpg	1aa2762dc6ed5d0ea297	59fc0c6f061fef9bebec4d0d5dca8a8718769bb7	256164
@@ -837,7 +835,6 @@ bsv-ggsel-en-apple-china-500-cny.jpg	5914d0a75bae768a3ee8	b465557bc616c5eaef12a3
 bsv-ggsel-en-apple-china-68-cny.jpg	ba2e940016f77c552f48	6fe9fca2014e67fba25b642185bff019658eab08	266256
 bsv-ggsel-en-apple-egypt-1000-egp.jpg	7391fe1e3b619d1aaf9a	8b1ab7103903f832c8765eedec31cbe251150460	266562
 bsv-ggsel-en-apple-egypt-1160-egp.jpg	9e4090e41a5693e2e5a2	502ec6903b3e2729b7a1d46f527435e498430084	266120
-bsv-ggsel-en-apple-egypt-1500-egp.jpg	0fc72c5d8d18dabc42e9	4b6f92f8fe42563af46a0815941267ac2bc427a1	266660
 bsv-ggsel-en-apple-egypt-500-egp.jpg	acf187baa61ff4b3fc52	c6ee7d6e099fecc5c8b1299be804ca3e750285a0	266483
 bsv-ggsel-en-apple-egypt-570-egp.jpg	35f6aaea03b7770c4110	6e692a59869e33428c4b8217be1ce8fa87c52748	265525
 bsv-ggsel-en-apple-finland-10-eur.jpg	507d4f0e4663fc4948c0	adb32b923c53b899c16b166294f4882369c3fcf3	263062
@@ -1173,7 +1170,6 @@ bsv-ggsel-en-apple-united-kingdom-200-gbp.jpg	96f3b78756acf9d13810	f6aa9158f5bf4
 bsv-ggsel-en-apple-united-kingdom-25-gbp.jpg	c6230f0fc9a6369adf01	b8f92142037fba28a644da6962ed42619167d02a	272802
 bsv-ggsel-en-apple-united-kingdom-250-gbp.jpg	60af56253a7eba9e2965	42363f9b87cfa6d4978fd631d11b8d7c3d81e4e9	275588
 bsv-ggsel-en-apple-united-kingdom-300-gbp.jpg	dc21fc6f6dacf413a0e7	749048582bb3794204bf360076e4831d50a81c41	275875
-bsv-ggsel-en-apple-united-kingdom-33-gbp.jpg	422d20b78711dda14749	1252059d12d4711b7a3865dfd254b16e24fb435a	273211
 bsv-ggsel-en-apple-united-kingdom-350-gbp.jpg	2b87564e1449fe099627	f941f4b2e39ea048a67ccdc68bd185c8a36d3f98	275655
 bsv-ggsel-en-apple-united-kingdom-40-gbp.jpg	d10606ad337e96d47bed	81c19532e1dd04dc99f63a6d729e2d9da5f0be94	272207
 bsv-ggsel-en-apple-united-kingdom-400-gbp.jpg	8f1f4672356403de140d	92f7c9ecb204fa489b72bf9940e044255f450157	275007
@@ -1350,7 +1346,7 @@ bsv-ggsel-en-ea-germany-15-eur.jpg	e07f96342ed6e9d82333	9150c3eb2849fde444d253d1
 bsv-ggsel-en-ea-germany-25-eur.jpg	cc9341574f8b821fbb53	18479ecb14e9a2d6380ccfecbba57ef8c57b8344	256122
 bsv-ggsel-en-ea-germany-40-eur.jpg	9d6d4ae7acfc3fe08ff0	f167af2d330af8963ee3b16ad306e9255a562386	255366
 bsv-ggsel-en-ea-germany-70-eur.jpg	15ba89cbbfac3c4f0f41	618657fbd9878b9462ab8e406a562406cc9bb468	255148
-bsv-ggsel-en-ea-global-25-eur.jpg	e81aa61c5902e757760b	836a144ef3c31518b4693647d001e6a37436a92e	257153
+bsv-ggsel-en-ea-global-1-months.jpg	6e667731e827356a870c	efde4d12965a9a7788e48a19f1cd6981c0c26871	257233
 bsv-ggsel-en-ea-ireland-100-eur.jpg	2660c0bde2f5c5e3d641	aa6c1c08a65645908b5b1bbe50767a456c9767b1	255426
 bsv-ggsel-en-ea-ireland-15-eur.jpg	62d29b0dd0e7a3587f20	35687a5dced8b623a51cf0e79a46a8be55166af9	252940
 bsv-ggsel-en-ea-ireland-25-eur.jpg	8465c8c462fdc0ada598	1ed37cc3ea4ece7f5729386a6096ec59bd8db57b	254618
@@ -2324,7 +2320,6 @@ bsv-ggsel-en-psn-lebanon-5-usd.jpg	929d120e01c9ddc1798b	c4930af8f796f3309b9ab6ce
 bsv-ggsel-en-psn-lebanon-50-usd.jpg	27eee9d40514cdd68627	6a6d9fbc2d7aa7587bc4a5677183c0d3cea6feb8	276562
 bsv-ggsel-en-psn-lebanon-60-usd.jpg	1026dffd5fddb89de126	5646b01adc845c07cf611773c7d5c77eb7b9bf4a	277153
 bsv-ggsel-en-psn-lebanon-70-usd.jpg	dd806b0fc99dd6efff0c	74ba1b92bf0b2ac5926f960a5c28c282762ecc09	275747
-bsv-ggsel-en-psn-lebanon-83-aed.jpg	7c9a97b94f80e639492a	92a58426dbf29489216f3de4d95b4c1b8f0f6bc3	276315
 bsv-ggsel-en-psn-lebanon-83-usd.jpg	0c9568eea0803be13be3	b0aa66e6a5d46953e53f4748e57aa7970df8439f	277140
 bsv-ggsel-en-psn-luxembourg-10-eur.jpg	e536c95c5282ddde5e38	08cd7a3ec18af97b9ab343754a4cf6c1086e643f	274388
 bsv-ggsel-en-psn-luxembourg-100-eur.jpg	5e3a949ba4b9937d1ac6	c3dda3b61d36f4b6691c814f6ea8decbd2c51745	277248
@@ -7237,7 +7232,6 @@ bsv-psn-lebanon-5-usd.jpg	e684ce40986ebeb85d62	7424684da8dd2b9520c96d07997586294
 bsv-psn-lebanon-50-usd.jpg	f78203310c9ef24e0379	4c09ce2fb1decec4d825cd095dea8b5a3abdf05a	272699
 bsv-psn-lebanon-60-usd.jpg	871d6a30bc9e036f5c9a	01d717b519f69246b8d21f510b7d40cbfb3c883b	273297
 bsv-psn-lebanon-70-usd.jpg	f03a492909ea36ff0a2b	98570a38be28308320505df4a8780e44dbcbc23f	271857
-bsv-psn-lebanon-83-aed.jpg	a0937eea3e9adc1b3c5d	ffc1da468537a89f0a17c80a1bdaa20789ddec3f	272467
 bsv-psn-lebanon-83-usd.jpg	5fb1d441777069b3a9a5	d4f4bdf36f562a6622a7ab87e5c1afdc09240f6a	273288
 bsv-psn-luxembourg-10-eur.jpg	71deb399408964c24465	894cdb8e17ae9ad0b09f97fb3a99635027f42f47	275453
 bsv-psn-luxembourg-100-eur.jpg	b11c5ebe0ff40e6bc3fa	cc5d31992c0612e41d1e79b8482700b86951d41e	278338
@@ -11427,7 +11421,6 @@ bsv-yandex-apple-china-500-cny.jpg	62f18dd87ebfd89594cd	18d753bff9b822ef3640484e
 bsv-yandex-apple-china-68-cny.jpg	c20aa02aaa4e3ae425fa	37d5e5e4a33d9fb658a2a6602c1bce1ed1d7af6b	268046
 bsv-yandex-apple-egypt-1000-egp.jpg	b928c6c48866021d39c9	623274d4875177d66d4f579f3a9eb4e69307ef2a	268135
 bsv-yandex-apple-egypt-1160-egp.jpg	88efe3b4a8dee6321474	2625bcd64d3d8334d4b427f1c4d61408af11c926	267786
-bsv-yandex-apple-egypt-1500-egp.jpg	30aead9dae29a2a00ea0	bf7773a73b804d390b0e3c0e2d6307af8bc2b254	268183
 bsv-yandex-apple-egypt-500-egp.jpg	d5c59a344dd38cee4327	a4b397bf055dfa3cfd78caf1ef4d3369ca771d56	267999
 bsv-yandex-apple-egypt-570-egp.jpg	358941b8d332c5a07f9d	de8a63a9947c116591035cc865a0e1c7a8daff3b	267145
 bsv-yandex-apple-finland-10-eur.jpg	235e4d86db3c1d400c79	52366f5c45d989a5795a1be6e4fd22577efde5c8	266309
@@ -11763,7 +11756,6 @@ bsv-yandex-apple-united-kingdom-200-gbp.jpg	1c41c2352622103b437e	424a6434d8b2286
 bsv-yandex-apple-united-kingdom-25-gbp.jpg	4abed305a47ce05a5657	cd8f6ed33812a0013d9765454c90c01b1e06c95a	273480
 bsv-yandex-apple-united-kingdom-250-gbp.jpg	36322d38d9d45d904eed	214912aa466cc1c3345b92d9e5eb9f7d1f6edd89	276298
 bsv-yandex-apple-united-kingdom-300-gbp.jpg	93a92fad14785a80162f	c4aca228eaccbeab2e9390b25ec81fee53b3a963	276550
-bsv-yandex-apple-united-kingdom-33-gbp.jpg	0fd78b2ced5a6055d269	81243d3b03f86398929efdc7a8dc81547f7ecf00	273929
 bsv-yandex-apple-united-kingdom-350-gbp.jpg	c8056cafdab887e6f93a	156d59f45ceff955817ec067a79de28ac87836d2	276401
 bsv-yandex-apple-united-kingdom-40-gbp.jpg	c549850cd8b850cbad9c	ee6a8141325325b4314b3c11f5e1b252a04debc9	272957
 bsv-yandex-apple-united-kingdom-400-gbp.jpg	eca2445ea73bdf3cc7ce	61e82052c512aaa66f9264b976a6f02cf1b4fa28	275650
@@ -11940,7 +11932,7 @@ bsv-yandex-ea-germany-15-eur.jpg	ba6e0c7442a82020e46d	0d9e36a7a88e4ff692dba801c8
 bsv-yandex-ea-germany-25-eur.jpg	e1cb7999239b7bc5e993	c00c2e4f060abf7cecd3530f0424a75fd0016abc	256534
 bsv-yandex-ea-germany-40-eur.jpg	303d1a10c426903b968f	4521156c1cb44a315bd18556573afadbb75a4cd7	255853
 bsv-yandex-ea-germany-70-eur.jpg	b38f0ac3ee92cb489dd3	dcf7b5e5fbda187d4eba23b4c2a59aeb3caba80e	255552
-bsv-yandex-ea-global-25-eur.jpg	9c11957a02bc0117ba79	a1314c62888f553940c4df9b238b1bc8b339fbb0	259417
+bsv-yandex-ea-global-1-months.jpg	6e2bc66c69eb07e435c8	f92a8bd75a4d4a6a96864ba97f00e09861e7f0f8	259382
 bsv-yandex-ea-ireland-100-eur.jpg	150dea6880c8a15d1f0e	2c58d2f6a8d124e08784906497fca2ab9e0341f0	257054
 bsv-yandex-ea-ireland-15-eur.jpg	01d832b93c9f211ffed2	0d8d608ceca1a83f4eb5188b692bab0f2ba25116	254560
 bsv-yandex-ea-ireland-25-eur.jpg	1aa2762dc6ed5d0ea297	59fc0c6f061fef9bebec4d0d5dca8a8718769bb7	256164
@@ -12914,7 +12906,6 @@ bsv-yandex-psn-lebanon-5-usd.jpg	be311ec1412f4942ce77	461629c31dde88a1d1a4831b4e
 bsv-yandex-psn-lebanon-50-usd.jpg	f8b3656ea3a6ca494f6d	44bbf46b3636cf9b61656d4b7e43c1a94e19ff3d	273031
 bsv-yandex-psn-lebanon-60-usd.jpg	6b4b8209d849826cab37	4379a822fa3fcb31ec0fcd1f9acc9b671bb2f1e8	273617
 bsv-yandex-psn-lebanon-70-usd.jpg	06b3798e8a5b4cf06d3a	cec57a937d1408f81e3bab415c656149e478b726	272218
-bsv-yandex-psn-lebanon-83-aed.jpg	48c654165722199d02d6	7cfbcc5a7c06768ca738ce633f2ab9e48e1ac271	272772
 bsv-yandex-psn-lebanon-83-usd.jpg	01770df74b62d4f36ce9	f00c2d01c06f4db768b8acd8c8b0cb4f3788d16e	273604
 bsv-yandex-psn-luxembourg-10-eur.jpg	e726188e0bf1c5c3c7b2	0b73df5ad9a2a79567c6378d03f69962fc29cd4d	275792
 bsv-yandex-psn-luxembourg-100-eur.jpg	25021d6dffe237e59fbe	9abb855d0549aa1b33545c4299a9d510dff36967	278619
