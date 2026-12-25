@@ -416,6 +416,7 @@ bsv-apple-united-kingdom-40-gbp.jpg	98bebed67b6cd114a489	73b9e50794bf154445c1cc7
 bsv-apple-united-kingdom-400-gbp.jpg	86348c0bafb0f19b3f22	d60a6f5ea8ee70e81a9c4d91fdc6b7a2eba306e8	274747
 bsv-apple-united-kingdom-5-gbp.jpg	dd997d4d2b3811c753fe	143a51e509338b61de966b0c0fe95916aa16a40d	269645
 bsv-apple-united-kingdom-50-gbp.jpg	f9ea758f556306c3fa11	cff6ac9ef0d7db3f5e385a0be6c0390f150e9ed4	272497
+bsv-apple-united-kingdom-56-gbp.jpg	4bcb34e40b01d991af19	4230d41f072f491e60b3bd3b65456bb8acf71384	272953
 bsv-apple-united-kingdom-75-gbp.jpg	e6e74a5d298c86bdc683	57cab421a0d7a9b0285e8b3e1d585509f30095da	271561
 bsv-apple-united-states-10-usd.jpg	c9a621649273da5bbce5	f0a189354fc543e817713be371ec954af588a704	263399
 bsv-apple-united-states-100-usd.jpg	bba1cab52668f178eede	ec51f3aa8bdfb9af32188e7c637868ae138434ae	266177
@@ -478,7 +479,6 @@ bsv-apple-united-states-44-usd.jpg	e598d1a9a62556f72029	edfd250b36cb48a315e16ef0
 bsv-apple-united-states-45-usd.jpg	fd1c99ba2383d7816878	bf95a4468bb5aee1a5660070117c4d49efe1c0ce	264566
 bsv-apple-united-states-450-usd.jpg	5f6e302213c8e4adadb4	30e961e3c3746cd2c8341e0580b04c4848698e19	267198
 bsv-apple-united-states-48-usd.jpg	a46d27de3e5fad8c30c9	1f493c86efd7a285a5841435ae3fffeedac7ae5d	264896
-bsv-apple-united-states-480-usd.jpg	b21050ff909eab81c859	eacfca9ab54f6638109e9d5d057413f78e351d8e	267816
 bsv-apple-united-states-49-usd.jpg	2cd380578263164ef7e0	e756de4e363fc1234c033d2d4b7773e170ddd761	264745
 bsv-apple-united-states-5-usd.jpg	475d7fc785d0d834665f	c402a842facc851be9764e8b7af2159d2a433052	262352
 bsv-apple-united-states-50-usd.jpg	9b8ee72e5ea055b8c6c7	f951a1d9d142f82dde53d6cb50dc3ec6af3d43b3	265021
@@ -1177,6 +1177,7 @@ bsv-ggsel-en-apple-united-kingdom-40-gbp.jpg	d10606ad337e96d47bed	81c19532e1dd04
 bsv-ggsel-en-apple-united-kingdom-400-gbp.jpg	8f1f4672356403de140d	92f7c9ecb204fa489b72bf9940e044255f450157	275007
 bsv-ggsel-en-apple-united-kingdom-5-gbp.jpg	68ff09a13c6f8af17473	491c1a18022cf50c81e69fb1cb1eace801b751e6	269965
 bsv-ggsel-en-apple-united-kingdom-50-gbp.jpg	c3447f96b3d2818a9b82	01e8b916de3731f872f69b2d1d1b37a250762083	272736
+bsv-ggsel-en-apple-united-kingdom-56-gbp.jpg	ee30c3d0bbe203b1e2f2	4e84d574d5fc86d1bb9c4315a4e7ce21ffcf63bc	273218
 bsv-ggsel-en-apple-united-kingdom-75-gbp.jpg	12739d3e3611180a75d0	d44cd8bf8b1df9b8f44b6def6ed2e28ff1f6ec71	271868
 bsv-ggsel-en-apple-united-states-10-usd.jpg	73a442bc6f1a09f13f78	e411e5218b3d5c4dcd79b33220019e3b1ab3d25d	270685
 bsv-ggsel-en-apple-united-states-100-usd.jpg	decca5b5c1708dde4bf4	91e5b6f6e4b8c39d66c81b01f084dbea7de0a3ec	273505
@@ -1239,7 +1240,6 @@ bsv-ggsel-en-apple-united-states-44-usd.jpg	3145f8f2490264a2ca7a	891911f9d3f56c7
 bsv-ggsel-en-apple-united-states-45-usd.jpg	07a484dac16a56b8794a	a350ef58a255a682f8029b9b5a54db9801ed3d4d	271854
 bsv-ggsel-en-apple-united-states-450-usd.jpg	e3a34d9c0b0e6f66a968	85ceb7a1560386bd186e0c44a8df8da875ea55bc	274504
 bsv-ggsel-en-apple-united-states-48-usd.jpg	85a52c7c65d2bdc6da7f	ce8aa292986fff913a6fb092aa7d7686df4b5ef6	272206
-bsv-ggsel-en-apple-united-states-480-usd.jpg	49e0ca75d8bec5fc2afb	83f346b995271f5621db7090444a5eab1f635d9d	275103
 bsv-ggsel-en-apple-united-states-49-usd.jpg	33da369998dd0c0bea01	c8f5466903bfff16c82dca07fadf13b1702bdc7f	272100
 bsv-ggsel-en-apple-united-states-5-usd.jpg	71f30ad0a6d20c87e0ca	45c9cdbef83f6ff8275331daa74570dc94b1fdf8	269630
 bsv-ggsel-en-apple-united-states-50-usd.jpg	cd587b376b887806c61c	77b78f62b37e71203e48e16cbed9a8cb0e6c9ece	272322
@@ -11766,6 +11766,7 @@ bsv-yandex-apple-united-kingdom-40-gbp.jpg	c549850cd8b850cbad9c	ee6a8141325325b4
 bsv-yandex-apple-united-kingdom-400-gbp.jpg	eca2445ea73bdf3cc7ce	61e82052c512aaa66f9264b976a6f02cf1b4fa28	275650
 bsv-yandex-apple-united-kingdom-5-gbp.jpg	6017927130b04d89d03e	4aa236c7fa221dbc4e641f17be2b710756c0fb3d	270859
 bsv-yandex-apple-united-kingdom-50-gbp.jpg	f300f0a28b3accb112d3	001477261fcc71e706cfe992fdb1875177d6c5f6	273516
+bsv-yandex-apple-united-kingdom-56-gbp.jpg	3a47da0c6525e2547862	7bb9ce2c584b403e43bccf5ba1651b9f86494e43	273972
 bsv-yandex-apple-united-kingdom-75-gbp.jpg	21fff83018ec4ffa5360	50082d5251c17f1b8b8a78a4f4fe2e5117759663	272686
 bsv-yandex-apple-united-states-10-usd.jpg	e178961bed142c4c673b	bcbc7595c1911a7eb02804bb14f5921bf4aa0b82	264501
 bsv-yandex-apple-united-states-100-usd.jpg	a336aa03a4bd903226f3	15de0473298b571679932dd58c79d126a4c17782	267198
@@ -11828,7 +11829,6 @@ bsv-yandex-apple-united-states-44-usd.jpg	438e533e927f977fd4a0	90def81d644f98bfb
 bsv-yandex-apple-united-states-45-usd.jpg	9af8e79e898b23cba938	80e002b58f7aaaa6d277f86b7d1e3b8d43f92498	265621
 bsv-yandex-apple-united-states-450-usd.jpg	6d80d2b446d7da48d7df	63b78335bebc0b0e83c7521f7612577ed88d4341	268259
 bsv-yandex-apple-united-states-48-usd.jpg	5097055e943c4f310948	e645e7b671a055669b7df886aab7f50eb0fbd6ca	265938
-bsv-yandex-apple-united-states-480-usd.jpg	08f2ddc99b22eda5178a	d92ef40d71e4fcb533cd01beb30d1f393dc3274f	268750
 bsv-yandex-apple-united-states-49-usd.jpg	82063bac5cd8e4965c20	b5ff0dddadc1787f4a081108fa6d68855efaab8e	265740
 bsv-yandex-apple-united-states-5-usd.jpg	439b3f656f87fb0be640	1f7963a86fb96ad4db65ee159b4192c23f1de99d	263507
 bsv-yandex-apple-united-states-50-usd.jpg	58a45ddb8aba05eb37e4	c443870a8514ae815e865c0a9133dda11c30544a	266084
