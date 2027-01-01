@@ -149,7 +149,7 @@ bsv-avito-nintendo-north-america.jpg	7e50dc2d6cbe99c2f981	29be19ab59b30d390120ee
 bsv-avito-nintendo-norway.jpg	2b5903ea298b986e8574	4e8927d6e51f68f555d7b6d2b5ae1a8dcaeeff4b	265332
 bsv-avito-nintendo-philippines.jpg	2c4753866598dbb895b4	3e0d7b7b25a997357fe62cddb7025c7ba289b36c	252866
 bsv-avito-nintendo-poland.jpg	6cac83fbbc6facd920fe	d516a06bba2ba4f2574f060a94b2540f139d06fd	259271
-bsv-avito-nintendo-portugal.jpg	9df2f60a788154a033f0	989bf466128b5e871454e524d3b7048d673ce65f	262718
+bsv-avito-nintendo-portugal.jpg	683c80fc4592730034ed	4c2b851ca0643a734d2d8bd7392929cc1328866c	264410
 bsv-avito-nintendo-slovakia.jpg	65a589fc7149ddc340b1	435866c05fe6932cf765732b41a09ab77a4c6c7b	265935
 bsv-avito-nintendo-slovenia.jpg	06aefc929d0ae799dd76	7ae2f402be6998e2f08d7b36496762d9ff3267c2	264618
 bsv-avito-nintendo-spain.jpg	393bf50fd8c0b2e4177a	42b31f3d9dc5be4079d3189299e9e245528e9f17	262294
@@ -205,7 +205,7 @@ bsv-avito-psn-sweden.jpg	8df45e6d8049d5c77ada	1d81d080557eb24a0e7644cce94a547396
 bsv-avito-psn-switzerland.jpg	15209a37a8bab8629d6d	3fe040e5aa9b2602902677a51971458d8ba3a83b	265385
 bsv-avito-psn-thailand.jpg	b81f60d25f15945dc7e3	2ee066d0bec56988562755287f694169ef009e42	266817
 bsv-avito-psn-turkey.jpg	ce30b48659aea1a02af9	9694daadf017e34c37e6bc646fdc9c0b6455818f	264694
-bsv-avito-psn-united-arab-emirates.jpg	45944158c3ad384d3793	d4ef47c436b5ae10275438794dbfc52f1c632c41	263037
+bsv-avito-psn-united-arab-emirates.jpg	3b3bd904a686b15c3d41	f5fee3e46e2282ed6882b8d045613548a725b098	261863
 bsv-avito-psn-united-kingdom.jpg	1a3a9af1ddb1c98c981c	81955d3cc299c730eadd19b9711b2947dd391b70	268466
 bsv-avito-psn-united-states.jpg	e443f19bed42c1966b4d	965d59593c58e376da6c5f75e25c96ffe9fb5361	258676
 bsv-avito-r2 games-global.jpg	ace2fb89384012790fd3	feefe0192ea4db5e38f0e3c97f6448a3de56bc54	281862
@@ -346,7 +346,7 @@ bsv-avito-steam-taiwan.jpg	a81b5965f7b86b1dccb6	0085b834c0292d5f02f65ca43c3e288b
 bsv-avito-steam-tajikistan.jpg	67bdf2ec0db8321133cd	0cae414ac5adac4362affc1e39e260fd3ddd05dd	256790
 bsv-avito-steam-thailand.jpg	6b9bd2010da013fd6ade	1e59a5a4bfe3398b450d44f971ce7aeabc27df99	254820
 bsv-avito-steam-tunisia.jpg	e1f988cae69b89ff0c4d	3c30855f87d02f2d20dac2fe999332551d13580b	250650
-bsv-avito-steam-turkey.jpg	9f62eddcc2c32738b270	1fa3187446e6e5c9d0f6fb1011ffbce30135f3f7	252850
+bsv-avito-steam-turkey.jpg	20d3d23b3bbe8fca8bdf	d10c514281ae885f8c644369d65b3fd95cd37c1c	249509
 bsv-avito-steam-turkmenistan.jpg	701a4c622a51201a5f61	eec153de94ec4546042a8e4362d19804a7064e82	257233
 bsv-avito-steam-ukraine.jpg	d0bc38e1e453f5ce72df	01a2b505510a3a35c7506e0edcfb338a3fcb63a9	250191
 bsv-avito-steam-united-arab-emirates.jpg	d2908c94596ea4843928	c30660c5e1d3f79e7fa47f0e05520e9f3379727e	251942
@@ -366,7 +366,7 @@ bsv-avito-valorant-malaysia.jpg	be6dffd8191803f15c54	71767ed4a5bab1bc0344531723a
 bsv-avito-valorant-new-zealand.jpg	efeb51a230953b4a28a8	6fb0a262aa41b4fcdfaff2fde129af8b4a62b16b	260995
 bsv-avito-valorant-philippines.jpg	9b9d4ff00683136f5612	825d06735e77e5871dc7d25dd053b843f9cc98a3	258304
 bsv-avito-valorant-russia.jpg	c72e79b20e452205d196	e4f8a6f04bd0a59f81903cafca143d4cad44e9e1	256283
-bsv-avito-valorant-singapore.jpg	e5ea1289f9e6ed6d40a6	cbe9787d0c8fc4ec96de29abcf2b22f8eac8bcc3	257303
+bsv-avito-valorant-singapore.jpg	9756293a49af437fd866	6508b00d4b1d3ee56d4bacfab01dfee35323ca67	260101
 bsv-avito-valorant-turkey.jpg	219cc05310fc3682165b	1eed36ccfc22ca296c84c9a3169258cbfeec6ed4	254379
 bsv-avito-valorant-united-states.jpg	bf92960a0237ff2e7d15	afa8873d1885ca5452b1aa1aa921d8a6984bff49	253355
 bsv-avito-vix premium-mexico.jpg	442908d2de20087e200f	a36174499dd1363c3afc70f502cf0e8b54be9eb9	276291
@@ -668,7 +668,7 @@ bsv-ggsel-en-roblox-euro-area.jpg	42e30f9cfbed2f3c1bb3	c2857a4701a8d385bf9cf8c18
 bsv-ggsel-en-roblox-finland.jpg	4f028ac57943cf2e5002	ac57178a3d9892fdefa3695da1c7a72876dcb74a	239429
 bsv-ggsel-en-roblox-france.jpg	e3b0faac1a65e7bcea97	cf0f2b4232f5530a0f21e2618781d3919de2528c	240062
 bsv-ggsel-en-roblox-germany.jpg	c409e859c2df2112d6f1	108a4104ace9382287ba3768f14ee29d996a5053	241078
-bsv-ggsel-en-roblox-global.jpg	bf6d7748ae3d36c2e8c9	e03798b7caeeb6371be0f8be1c0ef2b731ae170e	244477
+bsv-ggsel-en-roblox-global.jpg	3e00db3174330ec07475	508b2c6466db5a40bce5e84d365547e30838cb38	245868
 bsv-ggsel-en-roblox-hong-kong.jpg	6166b0a403105cc25153	dcc806bf8b0ef97537beffa56ddaff542ecbf47d	246035
 bsv-ggsel-en-roblox-india.jpg	a0465a71a6879e152342	21e84668805a4b8c4190ada35cd958c3f908a6c0	240703
 bsv-ggsel-en-roblox-indonesia.jpg	4ee7e471a0da1b440dcc	9cefa33fd5d2380e0df90e3c5e62f115e2bc88e2	246687
@@ -682,7 +682,7 @@ bsv-ggsel-en-roblox-norway.jpg	d69f385dfb4f9d262281	b336bfe24cf8edc2a32cd0dc5310
 bsv-ggsel-en-roblox-poland.jpg	9e820bb3e14fbb6f22d9	d6f0a18b37cc3f5ab4b81a6d364fb26bfa9a72e0	240924
 bsv-ggsel-en-roblox-portugal.jpg	40a3252bb818d5a67cfd	6efe0c17c1d9146fb35c1a940550180c234ed2d6	241196
 bsv-ggsel-en-roblox-romania.jpg	a82c214d00dc2234f61a	2097e0dc89e3c6ca91fbd6d95da3b2a836295baa	245681
-bsv-ggsel-en-roblox-russia.jpg	f158dc4a31ff9a366f68	355b571bf6a0b1a2d7cd4d6ed88bf6a4a755d190	243274
+bsv-ggsel-en-roblox-russia.jpg	2175305a22d7af31abeb	446f6de266c7df634f847eb71ae5d3c748b482a0	244626
 bsv-ggsel-en-roblox-saudi-arabia.jpg	849ddb3fba101aca0b01	727ced758276ba5c052896cd0ddf937274d54798	248024
 bsv-ggsel-en-roblox-singapore.jpg	7a89c974e919937c06ed	f25cb638d0f4cdb0df92d772be8e9e1ca6035862	246972
 bsv-ggsel-en-roblox-south-africa.jpg	992e61cf4da79b2213a2	9cecab6164e05dca48509e65157062fdf3fc4560	248116
@@ -901,6 +901,8 @@ bsv-ggsel-ru-psn-norway.jpg	25961505a2a7b708190a	cda5f6e6d58f611b604e388ce095e41
 bsv-ggsel-ru-psn-saudi-arabia.jpg	1aa9353514f17fc78458	637125e75ddf3003a66848476714c338b4622d5b	268414
 bsv-ggsel-ru-psn-sweden.jpg	7db95b55cafb10b3d37f	37b213d30d4084cf70114bcdb7a0435d1c2dc3c3	266045
 bsv-ggsel-ru-psn-united-arab-emirates.jpg	2ccd8d27443bf8360844	335411a30b2c8b0856b234556f0dbead238263c7	261230
+bsv-ggsel-ru-roblox-global.jpg	18f96437eec8b462024a	10f0eb61d6287f5a428cedf0047db9bfa776035e	245607
+bsv-ggsel-ru-roblox-russia.jpg	761a0e45100d3b9545f6	7b1f7c75fc65d75ecaf62080078f053f129136ef	242764
 bsv-ggsel-ru-roblox-united-arab-emirates.jpg	e18729bcbb16212bda9c	264cebf8ca37981c72812b6135b88a4dd1a7d489	237578
 bsv-ggsel-ru-steam-brazil.jpg	6f3bcbcecafe724875e7	c317a2124051625293a9781bd30d617288aa412c	257835
 bsv-ggsel-ru-steam-china.jpg	33772e35a8717614ba86	03cc1fc16cebd056e116265ff505fc9f10469927	251891
@@ -957,17 +959,6 @@ bsv-plati-ru-apple-egypt.jpg	eba31d2a5a1f4136d62c	9d5487d3842ccba99bc0d23267eb9a
 bsv-plati-ru-apple-ireland.jpg	b2eb7521bae89f8a4871	6d5013c0193b4a519c33b416fc943de875ead180	254045
 bsv-plati-ru-apple-saudi-arabia.jpg	3db0a226d5a87485b2dd	aad07b773ec0904ffe787b6b4db48ad7d6b39a0c	263959
 bsv-plati-ru-apple-united-states.jpg	2a02e31e38e7f0acdd5c	a1afd7c114ae2c5b45343ba665cf1e1313077ac1	252408
-bsv-plati-ru-nintendo-bulgaria.jpg	5839f313da34100cb8b3	03c0ce3adbd9e1bae4f4691196c71090f3e6ef04	260794
-bsv-plati-ru-nintendo-croatia.jpg	9baa50770ab4fbf02712	d0644e78d55b29e213b672b6745e556fa78f2672	263498
-bsv-plati-ru-nintendo-cyprus.jpg	3b244fff638526428ecf	0664e785043efb48dc5e8e0a1292acb3212a8c85	255793
-bsv-plati-ru-nintendo-estonia.jpg	72416df1fd851e13e8f7	8cc55c7554af2f35e94ab0ab16f558c12a06b60e	262030
-bsv-plati-ru-nintendo-greece.jpg	027b084c0bd5710bec39	705e415c7daacdc729f3724c73d644de1cc75fb1	259639
-bsv-plati-ru-nintendo-latvia.jpg	0a8294e893c8c8f350e4	f2cc61df62b21573f312fe81cf46527470b08365	259997
-bsv-plati-ru-nintendo-lithuania.jpg	b9fb2c7af17f77a74c81	d5dfae208d745ac58829fbad869b216d56a57f3d	258309
-bsv-plati-ru-nintendo-luxembourg.jpg	af51995ff728ae049e55	aa8ae289234a04fd1aac381fc5f4a593e305f69b	264264
-bsv-plati-ru-nintendo-malta.jpg	8452758f0b844d45eb67	d4671680f23f89856b430e90c5c2ae36d89234a9	260321
-bsv-plati-ru-nintendo-slovakia.jpg	cfe5ff4601d98cea3d85	05adc21d01cb5874844f2a9be2b0a0419e6c5977	264277
-bsv-plati-ru-nintendo-slovenia.jpg	0fae96da1f1333ad1a47	bdcad5702b6c5bde9486369ceebb4857b0d56c11	262967
 bsv-plati-ru-psn-poland.jpg	f02e9f785d800089c4b0	05bd3fde1eeedb895a67bc0b090efee0d546b496	262297
 bsv-plati-ru-psn-saudi-arabia.jpg	1aa9353514f17fc78458	637125e75ddf3003a66848476714c338b4622d5b	268414
 bsv-plati-ru-roblox-global.jpg	18f96437eec8b462024a	10f0eb61d6287f5a428cedf0047db9bfa776035e	245607
